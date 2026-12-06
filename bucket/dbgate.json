@@ -1,5 +1,5 @@
 {
-    "version": "7.3.6",
+    "version": "7.3.7",
     "description": "Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application.",
     "homepage": "https://github.com/dbgate/dbgate",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-win_x64.zip",
-            "hash": "03695b2951622b2b706e0a5e04fb62bf4a0ca502134de6f3575b77d4590dd6dd"
+            "url": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.zip",
+            "hash": "0ce71a84b2b8fcf9e48f0f4885cdf402886d9d9efd0644cfb4b04373a848ead1"
         }
     },
     "##env_add_path": "bin",
